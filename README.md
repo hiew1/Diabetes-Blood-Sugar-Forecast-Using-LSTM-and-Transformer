@@ -7,8 +7,11 @@ Wei Leong Hiew's Master in Computer Science Final Capstone Project for ICS699.
 Diabetes Blood Sugar Forecast Using LSTM and Transformer
 
 Original Author: Wei Leong Hiew
+
 Academic Work: Master of Computer Science – Final Capstone Project
+
 Course: ICS699
+
 Project: Handling Irregular Time Series Data in Predicting Blood Sugar Level
 
 Copyright Notice
