@@ -24,18 +24,13 @@ Unless otherwise stated, all original content in this repository is protected by
 
 No license is granted for unauthorized reproduction, redistribution, modification, publication, or commercial use of this work.
 
-You may view this repository for personal learning, academic reference, and evaluation purposes, provided that proper attribution is given to the original author.
-
 You may not:
 
 Claim this project, research, documentation, or original implementation as your own.
 Submit this work, in whole or in part, as your own academic assignment, thesis, or research.
-Republish or redistribute substantial portions of this work without prior written permission.
-Use this work commercially without prior written permission.
+For permission to reuse or reproduce this work, please contact the original author through GitHub.
 Any academic reference to this project must clearly acknowledge:
 
 Wei Leong Hiew – Master of Computer Science Final Capstone Project (ICS699).
-
-For permission to reuse or reproduce this work, please contact the original author through GitHub.
 
 This repository is published to showcase my academic and technical work and to establish a public record of authorship and development.
